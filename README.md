@@ -1,4 +1,13 @@
-# Fraud Analytics with SQL
+# Fraud Analytics with SQL | Análise de Fraudes com SQL
+
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Fraud Analytics](https://img.shields.io/badge/Fraud%20Analytics-DC2626?style=for-the-badge)
+
+**EN:** Synthetic financial transaction analysis using PostgreSQL, risk prioritization and analytical queries.
+
+---
 
 Projeto educacional com dados sintéticos para demonstrar SQL aplicado à prevenção a fraudes financeiras.
 
@@ -28,4 +37,4 @@ Projeto educacional com dados sintéticos para demonstrar SQL aplicado à preven
 - `queries/`: análises fundamentais, investigação, comportamento e score
 - `dashboard/`: views para consumo no BI
 - `docs/`: documentação complementar
-- `images/`: demonstração do schema utilizado
+- `imagens/`: demonstração do schema utilizado
