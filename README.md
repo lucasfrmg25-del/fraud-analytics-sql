@@ -1,10 +1,5 @@
 # Fraud Analytics with SQL | Análise de Fraudes com SQL
 
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![Fraud Analytics](https://img.shields.io/badge/Fraud%20Analytics-DC2626?style=for-the-badge)
-
 **EN:** Synthetic financial transaction analysis using PostgreSQL, risk prioritization and analytical queries.
 
 ---
@@ -21,7 +16,13 @@ Projeto educacional com dados sintéticos para demonstrar SQL aplicado à preven
 
 > Alerta de risco não significa fraude confirmada.
 
-## Stack
+## Tech Stack | Tecnologias e ferramentas
+
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 - PostgreSQL
 - Supabase
@@ -29,7 +30,7 @@ Projeto educacional com dados sintéticos para demonstrar SQL aplicado à preven
 - CTEs
 - Window Functions
 - Git / GitHub
-- Power BI (próxima camada)
+- Power BI (próxima camada; ainda não implementada neste projeto)
 
 ## Estrutura
 
